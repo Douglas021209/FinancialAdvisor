@@ -1,0 +1,15 @@
+Client: douglas makofane
+Age: 22
+Income: R3.25e+06
+Expenses: R4698
+Savings: R3.2453e+06
+
+
+Investment Recommendations for douglas makofane:
+Risk Profile: Low Risk Tolerance
+Recommended Investment Strategy:
+- 70% in Government Bonds or Fixed Deposits
+- 20% in Mutual Funds
+- 10% in High-Yield Savings Accounts
+Available Savings for Investment: R3.2453e+06
+

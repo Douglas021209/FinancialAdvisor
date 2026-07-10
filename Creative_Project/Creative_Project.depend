@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1728983908 source:d:\c++\creative_project\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<fstream>
+	<cstdlib>
+	<memory>
+	<limits>
+
