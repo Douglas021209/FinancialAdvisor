@@ -1,0 +1,5 @@
+My first GitHub project.
+
+Created by Douglas Makofane.
+
+This repository tracks my C++ Financial Advisor project.
